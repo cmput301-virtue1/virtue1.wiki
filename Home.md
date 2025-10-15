@@ -15,5 +15,7 @@
 
 ## Project Part 2 Deliverables
 * [CRC Cards](https://github.com/cmput301-virtue1/virtue1/wiki/CRC-Cards)
+* [Storyboard](https://github.com/cmput301-virtue1/virtue1/wiki/Storyboard)
+
 
 
