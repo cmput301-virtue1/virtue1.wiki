@@ -14,6 +14,6 @@
 [Meeting 1](https://github.com/cmput301-virtue1/virtue1/wiki/Meeting-Minutes-1:-October-14,-2025)
 
 ## Project Part 2 Deliverables
-* CRC Cards - (https://github.com/cmput301-virtue1/virtue1/wiki/CRC-Cards)
+* [CRC Cards](https://github.com/cmput301-virtue1/virtue1/wiki/CRC-Cards)
 
 
