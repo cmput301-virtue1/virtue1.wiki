@@ -1,11 +1,6 @@
 # Welcome to the virtue1 wiki!
 
 ## Team Members:
-* Deepika Chandrashekhar - dchandr1
-* Shula Juguilon - sj1001-code
-* Cooper Sobey - CooperSobey
-* Zanab Akbar - Zanab-Akbar
-* Kimi Ryan - kimiryan
 
 | Name | CCID | Github Username |
 | :--- | :------: | ----: |
@@ -15,5 +10,7 @@
 | Kimi Ryan | kimiryan | kimiryan |
 | Zanab Akbar | zanabuns | ZanabAkbar |
 
+## Meetings:
+[Meeting 1](https://github.com/cmput301-virtue1/virtue1/wiki)
 
 ## Project Part 2 Deliverables
