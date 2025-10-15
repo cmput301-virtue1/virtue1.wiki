@@ -1,7 +1,14 @@
 Members Attending: Deepika, Shula, Cooper, Kimi
 
 ### Attendance
-- [ ] Deepika
+- [x] Deepika
 - [x] Shula
-- [ ] Cooper
-- [ ] Kimi
+- [x] Cooper
+- [x] Kimi
+- [ ] Zanab
+- [ ] Linh
+
+### Work distribution:
+Backlog: Linh, Zanab
+UI Mockup/Storyboard: Kimi, Cooper
+CRC Cards: Deepika, Shula
